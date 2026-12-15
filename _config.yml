@@ -14,7 +14,7 @@ timezone: Asia/Seoul
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: 유부초밥이 포함된 이미지 클릭 # the main title
+title: 유부초밥이 포함된 이미지를 클릭하시겠습니까? # the main title
 
 tagline: 유부초밥 안좋아합니다. # it will display as the subtitle
 
